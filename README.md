@@ -18,6 +18,7 @@ Anti-detect browsers create isolated browser profiles with unique fingerprints, 
 | Incogniton | Windows, macOS | 10 profiles | Selenium integration |
 | Octo Browser | Windows, macOS | No | Quick profile creation |
 | Kameleo | Windows, Android | No | Mobile fingerprinting |
+| [Mosaic](https://mosaicbrowser.com) | macOS (Apple Silicon), Windows | 3 profiles | Timezone, language and location follow the proxy's IP; REST API + MCP on Pro; imports GoLogin, Dolphin{anty}, AdsPower, Octo and Multilogin exports |
 
 ## Fingerprint Testing Tools
 
