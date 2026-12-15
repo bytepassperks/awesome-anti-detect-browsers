@@ -18,6 +18,7 @@ Anti-detect browsers create isolated browser profiles with unique fingerprints, 
 | Incogniton | Windows, macOS | 10 profiles | Selenium integration |
 | Octo Browser | Windows, macOS | No | Quick profile creation |
 | Kameleo | Windows, Android | No | Mobile fingerprinting |
+| [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | macOS, Windows, Linux | Free (MIT) | Local Chromium profiles with a CLI, MCP tools and Playwright support for web testing |
 
 ## Fingerprint Testing Tools
 
